@@ -1,20 +1,21 @@
-## Timeline
-* Master schedule
+## Project
+* [Master schedule](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=0)
+* [Meeting Notes](https://docs.google.com/document/d/1S7z5A7u3ck2v2I2GIu_wgycN95YqAIYuHancAcTFVNE/edit)
 ## Product
-* Product exploration summary
+* [Product exploration summary](https://docs.google.com/presentation/d/1xVRn7z4d3MLQL26XNKF9JDNYc1ahSfawMzP3XhXb42I/edit?ts=5b151113#slide=id.p)
 * Landing page tests
-  * summary (WIP)
-  * test page #1, test page #2
-* User story
+  * [summary](https://docs.google.com/presentation/d/1E7WBLS82WpJ14XhyjLbvThMsc0xMoDvKX52baDhTUHk/edit#slide=id.g3dc5425ac0_0_38)
+  * [test page #1](https://www.screenshotexplorer.com/d.html?utm_source=twitter-a&utm_medium=cpc&utm_campaign=screenshot-2018q3&utm_content=variant-a), [test page #2](https://www.screenshotexplorer.com/a.html?utm_source=twitter-b&utm_medium=cpc&utm_campaign=screenshot-2018q3&utm_content=variant-b)
+* [User story](https://docs.google.com/document/d/1OUIFRc23z9aFOeq_rifBsKOOMAgUDTeVqsrqzmBXoLc/edit)
 ## Design
-* Interaction spec (WIP)
-* Visual spec (WIP)
+* [Interaction spec (WIP)](https://docs.google.com/document/d/1OUIFRc23z9aFOeq_rifBsKOOMAgUDTeVqsrqzmBXoLc/edit)
+* [Visual spec (WIP)](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
 ## Engineering
-* APK (Aug.1)
-* Engineering breakdown
-* Github: Scryer
+* [APK (Aug.1)](https://app.bitrise.io/artifact/7235605/p/b6838767414cf8368e142b6efef1d2f3)
+* [Engineering breakdown](https://docs.google.com/document/d/1fVxr6q_UsH86P_TeKeJV09w_zcs5PfHw36RIL2lwHpE/edit)
+* Github: [Scryer](https://github.com/mozilla-tw/Scryer)
 ## Quality
-* Test plan - part of draft: wait for the team to review
+* [Test plan (WIP)](https://docs.google.com/document/d/1ZzW8BWcz4MbtFOqyKqpmxifzZjS0XeKSCdKzvT8qXus/edit)
 ## EMG Member List
 * Product: Joe Cheng
 * UX: Morpheus Chen (Interaction), Fang Shih (Visual), Harly Hsu
