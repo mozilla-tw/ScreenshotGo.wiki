@@ -8,7 +8,7 @@
   * [test page #1](https://www.screenshotexplorer.com/d.html?utm_source=twitter-a&utm_medium=cpc&utm_campaign=screenshot-2018q3&utm_content=variant-a), [test page #2](https://www.screenshotexplorer.com/a.html?utm_source=twitter-b&utm_medium=cpc&utm_campaign=screenshot-2018q3&utm_content=variant-b)
 * [User story](https://docs.google.com/document/d/1OUIFRc23z9aFOeq_rifBsKOOMAgUDTeVqsrqzmBXoLc/edit)
 ## Design
-* [Interaction spec (WIP)](https://mozilla.invisionapp.com/share/24N3MMQB986)
+* [Interaction spec (v1.0+)](https://mozilla.invisionapp.com/share/24N3MMQB986)
 * [Visual spec (WIP)](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
 ## Engineering
 * [APK (Aug.1)](https://app.bitrise.io/artifact/7235605/p/b6838767414cf8368e142b6efef1d2f3)
