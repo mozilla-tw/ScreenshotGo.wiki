@@ -16,6 +16,7 @@
 * Github: [Scryer](https://github.com/mozilla-tw/Scryer)
 ## Quality
 * [Test plan (WIP)](https://docs.google.com/document/d/1ZzW8BWcz4MbtFOqyKqpmxifzZjS0XeKSCdKzvT8qXus/edit)
+* [Test case (WIP)](https://docs.google.com/spreadsheets/d/1yguAeU7t--eoJhg4hbINcKzfiLKEQ5FCVoBVPWa05kE/edit#gid=1565187078)
 ## EMG Member List
 * Product: Joe Cheng
 * UX: Morpheus Chen (Interaction), Fang Shih (Visual), Harly Hsu
