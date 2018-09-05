@@ -4,7 +4,7 @@
 * Key features (or 1st + 2nd level menu features) not working as intended
 * Regression from user point of view (Definition of “Regression” is as below)
 * Crashes (repro. rate/impacted user # will be considered during Priority discussion)
-* 5% key performance drop (per current metrics: Cold App Launch time + Web Page Loading)
+* 5% key performance drop (per current metrics: Cold App Launch time + Web Page Loading) <-- we may want to update this for Scryer
 
 ### S2
 * 3rd and beyond level menu features not working as intended
