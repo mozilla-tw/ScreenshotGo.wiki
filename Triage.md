@@ -19,7 +19,7 @@
 ## Definition of Labels (draft)
 
 * The S-system (S1, S2): following the severity definition above
-* The P-system (P1, P2): reflecting project priority with overall consideration (not necessarily aligns the bug severity)
+* The P-system (P1, P2): reflecting overall project priority (not necessarily aligns with the bug severity)
 
-* The "need" family (need investigation, need triage): action/attention needed but not a necessarily a specific person/team.
+* The "need" family (need investigation, need triage): action needed but not necessarily for a specific person/team
 * The "wanted" family (qa wanted, ux/vd wanted): used to ping a specific person/team.
