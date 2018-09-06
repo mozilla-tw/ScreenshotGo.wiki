@@ -15,3 +15,11 @@
 
 ### Release blocker
 * P1 (not necessary S1) will be blockers by default, as a general guideline
+
+## Definition of Labels (draft)
+
+* The S-system (S1, S2): following the severity definition above
+* The P-system (P1, P2): reflecting project priority with overall consideration (not necessarily aligns the bug severity)
+
+* The "need" family (need investigation, need triage): action/attention needed but not a necessarily a specific person/team.
+* The "wanted" family (qa wanted, ux/vd wanted): used to ping a specific person/team.
