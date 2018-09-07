@@ -27,4 +27,8 @@ All lower cases except the S and P system.
 * The "need" family (need investigation, need triage): action needed but not necessarily for a specific person/team
 * The "wanted" family (qa wanted, ux/vd wanted): used to ping a specific person/team.
 
-* The categories by function: let's fo with these 4 and adjust when needed 1)home-view 2)collection-view 3) detail-view 4) others
+* The categories by function: we'll start with these 4 and adjust when needed
+  1)home-view
+  2)collection-view
+  3) detail-view 
+  4) others
