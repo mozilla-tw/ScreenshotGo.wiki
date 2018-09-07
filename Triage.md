@@ -18,7 +18,7 @@
 
 ## Labels (draft)
 
-* Naming: All lower cases except the S and P system. 
+All lower cases except the S and P system. 
 
 * The S-system (S1, S2): following the severity definition above
 * The "need triage" label: use it (best with a with short comment) when you feel it's hard to judge the severity or have a different view of the given one (no need to un-label the original severity)
