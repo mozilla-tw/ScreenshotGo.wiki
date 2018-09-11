@@ -28,7 +28,14 @@ All lower cases except the S and P system.
 * The "wanted" family (qa wanted, ux/vd wanted): used to ping a specific person/team.
 
 * The categories by function: we'll start with these 4 and adjust when needed
-1. home-view
-1. collection-view
-1. detail-view 
-1. others
+  * home-view
+  * collection-view
+  * detail-view
+  * fab
+  * others
+
+* The categories by design comliance, for issues not comlying the Interaction or Visual spec
+  * ux-flow
+  * ux-string
+  * ux-color
+  * ux-others
