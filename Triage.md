@@ -35,7 +35,7 @@ All lower cases except the S and P system.
   * _**others**_
 
 * The categories by design comliance, for issues not comlying the Interaction or Visual spec
-  * _**ux-flow**_
-  * _**ux-string**_
-  * _**ux-color**_
-  * _**ux-others**_
+  * _**spec-flow**_
+  * _**spec-string**_
+  * _**spec-color**_
+  * _**spec-others**_
