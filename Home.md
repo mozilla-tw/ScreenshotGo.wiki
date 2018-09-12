@@ -1,3 +1,6 @@
+## Product Name
+* Firefox ScreenshotGo (confirmed with Brand team and Legal)
+
 ## Product Positioning
 * Wording in progress
 ## Launch target
