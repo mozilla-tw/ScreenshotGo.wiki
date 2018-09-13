@@ -1,6 +1,8 @@
 ## Project
 * [Master schedule](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=0)
+* [Issue Stats](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=348279949)
 * [Meeting Notes](https://docs.google.com/document/d/1S7z5A7u3ck2v2I2GIu_wgycN95YqAIYuHancAcTFVNE/edit)
+
 ## Product
 * [Product exploration summary](https://docs.google.com/presentation/d/1xVRn7z4d3MLQL26XNKF9JDNYc1ahSfawMzP3XhXb42I/edit?ts=5b151113#slide=id.p)
 * Landing page tests
@@ -15,8 +17,8 @@
 * [Engineering breakdown](https://docs.google.com/document/d/1fVxr6q_UsH86P_TeKeJV09w_zcs5PfHw36RIL2lwHpE/edit)
 * Github: [Scryer](https://github.com/mozilla-tw/Scryer)
 ## Quality
-* [Test plan (WIP)](https://docs.google.com/document/d/1ZzW8BWcz4MbtFOqyKqpmxifzZjS0XeKSCdKzvT8qXus/edit)
-* [Test case (WIP)](https://docs.google.com/spreadsheets/d/1yguAeU7t--eoJhg4hbINcKzfiLKEQ5FCVoBVPWa05kE/edit#gid=1565187078)
+* [Test plan](https://docs.google.com/document/d/1ZzW8BWcz4MbtFOqyKqpmxifzZjS0XeKSCdKzvT8qXus/edit)
+* [Test case & report](https://docs.google.com/spreadsheets/d/1tlhJBPlKwXmqzr-bZyykFbv1bbLzC0MMQxVWigF7zU0/edit#gid=1814723550)
 ## EMG Member List
 * Product: Joe Cheng
 * UX: Morpheus Chen (Interaction), Fang Shih (Visual), Harly Hsu
