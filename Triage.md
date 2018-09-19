@@ -4,7 +4,6 @@
 * Key features (or 1st + 2nd level menu features) not working as intended
 * Regression from theuser point of view (Definition of “Regression” is as below)
 * Crashes (repro. rate/impacted user # will be considered during Priority discussion)
-* 5% key performance drop (per current metrics: Cold App Launch time + Web Page Loading) <-- we may want to update this for Scryer
 
 ### S2
 * 3rd and beyond level menu features not working as intended
@@ -22,7 +21,7 @@ All lower cases except the S and P system.
 
 * The S-system (_**S1, S2**_): following the severity definition above
 * The "need triage" label: use it (best with a with short comment) when you feel it's hard to judge the severity or have a different view of the given one (no need to un-label the original severity)
-* The P-system (_**P1, P2**_): reflecting overall project priority (not necessarily aligns with the bug severity)
+* The P-system (_**P0, P1, P2**_): reflecting overall project priority (not necessarily aligns with the bug severity)
 
 * The "need" family (_**need investigation, need triage**_): action needed but not necessarily for a specific person/team
 * The "wanted" family (_**qa wanted, ux/vd wanted**_): used to ping a specific person/team.
