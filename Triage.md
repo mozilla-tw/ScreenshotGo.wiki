@@ -23,8 +23,8 @@ All lower cases except the S and P system.
 * The "need triage" label: use it (best with a with short comment) when you feel it's hard to judge the severity or have a different view of the given one (no need to un-label the original severity)
 * The P-system (_**P0, P1, P2**_): reflecting overall project priority (not necessarily aligns with the bug severity)
 
-* The "need" family (_**need investigation, need triage**_): action needed but not necessarily for a specific person/team
-* The "wanted" family (_**qa wanted, ux/vd wanted**_): used to ping a specific person/team.
+* The "need" family (_**need help, need triage**_): action needed but not necessarily for a specific person/team
+* The "wanted" family (_**qa wanted, ux wanted, epm wanted**_): used to ping a specific person/team.
 
 * The categories by function: we'll start with these 5 and adjust when needed
   * _**home-view**_
