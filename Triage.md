@@ -39,4 +39,4 @@ All lower cases except the S and P system.
   * _**spec-color**_
   * _**spec-others**_
 
-* The "process" label: add this label if you believe this could be a common task for multiple projects. (can be the referenced in the future, or proceduralized)
+* The "_**process**_" label: add this label if you believe this could be a common task for multiple projects. (can be the referenced in the future, or proceduralized)
