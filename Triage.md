@@ -15,7 +15,7 @@
 ### Release blocker
 * P1 (not necessary S1) will be blockers by default, as a general guideline
 
-## Labels (draft)
+## Labels
 
 All lower cases except the S and P system. 
 
@@ -38,3 +38,5 @@ All lower cases except the S and P system.
   * _**spec-string**_
   * _**spec-color**_
   * _**spec-others**_
+
+* The "process" label: add this label if you believe this could be a common task for multiple projects. (can be the referenced in the future, or proceduralized)
