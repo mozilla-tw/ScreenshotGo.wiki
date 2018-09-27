@@ -13,7 +13,7 @@
 * [Interaction spec (v1.0+)](https://mozilla.invisionapp.com/share/24N3MMQB986)
 * [Visual spec (WIP)](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
 ## Engineering
-* [APK (Aug.2)](https://app.bitrise.io/artifact/7262941/p/0c0feed5c9dadd718e8e710978b90f94)
+* [APK releases](https://github.com/mozilla-tw/ScreenshotGo/releases)
 * [Engineering breakdown](https://docs.google.com/document/d/1fVxr6q_UsH86P_TeKeJV09w_zcs5PfHw36RIL2lwHpE/edit)
 * Github: [Scryer](https://github.com/mozilla-tw/Scryer)
 ## Quality
