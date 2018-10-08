@@ -4,8 +4,8 @@ _**2018 Q4**_
 
 | Round # | PR Submitted | String Reviewed | L10n Due | Merge Day | Localized Build for Testing |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| _**1st**_  | _**Oct 02**_ | _**Oct 04**_ | _**Oct 08**_ | _**Oct 09**_ | _**Oct 10**_ |
-| 2nd  | Oct 09 | Oct 11 | Oct 15 | Oct 16 | Oct 17 |
+| ~~1st~~  | ~~Oct 02~~ | ~~Oct 04~~ | ~~Oct 08~~ | ~~Oct 09~~ | ~~Oct 10~~ |
+| _**2nd**_  | _**Oct 09**_ | _**Oct 11**_ | _**Oct 15**_ | _**Oct 16**_ | _**Oct 17**_ |
 | 3rd  | Oct 16 | Oct 18 | Oct 22 | Oct 23 | Oct 24 |
 | 4th  | Oct 23 | Oct 25 | Oct 29 | Oct 30 | Oct 31 |
 | 5th  | Oct 30 | Nov 01 | Nov 05 | Nov 06 | Nov 07 |
