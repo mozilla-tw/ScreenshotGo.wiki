@@ -11,14 +11,6 @@
 * [APK of milestone releases](https://github.com/mozilla-tw/ScreenshotGo/releases)
 ## Quality
 * [Test case & report](https://docs.google.com/spreadsheets/d/1tlhJBPlKwXmqzr-bZyykFbv1bbLzC0MMQxVWigF7zU0/edit#gid=1814723550)
-## Taipei/EMG Member List
-* Product: Chloe Chen, Joe Cheng
-* UX: Morpheus Chen (Interaction), Fang Shih (Visual), Harly Hsu
-* Engineering: Benjamin Cheng, Roger Chuang, Max Liu
-* Quality: Cynthia Tang
-* Marketing: Cynthia Wang, Eddie Lin, Stella Tseng
-* Comms: Peyton Sun
-* Project Management: Wesly Huang
 
 ## Others
 * [Product exploration summary](https://docs.google.com/presentation/d/1xVRn7z4d3MLQL26XNKF9JDNYc1ahSfawMzP3XhXb42I/edit?ts=5b151113#slide=id.p)
