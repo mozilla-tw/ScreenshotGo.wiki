@@ -1,6 +1,6 @@
 _**2018 Q4**_
-* Strating from Open Beta we'd like to try a one-week l10n cadenca. This will be subject to change when deemd necessary.
-* Below is the forecast timeline per the direction above. (the current one is put in _**Italic**_)
+* Starting from Open Beta we'd like to try a one-week l10n cadence, which is subject to change when deemed necessary.
+* Below is the forecast timeline (the current one is put in _**Italic**_)
 
 | Round # | PR Submitted | String Reviewed | L10n Due | Merge Day |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
