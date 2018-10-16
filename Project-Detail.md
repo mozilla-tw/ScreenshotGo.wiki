@@ -11,7 +11,7 @@
 * [User story](https://docs.google.com/document/d/1OUIFRc23z9aFOeq_rifBsKOOMAgUDTeVqsrqzmBXoLc/edit)
 ## Design
 * [Interaction spec (v1.0+)](https://mozilla.invisionapp.com/share/24N3MMQB986)
-* [Visual spec (WIP)](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
+* [Visual spec (v1.0+)](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
 ## Engineering
 * [APK releases](https://github.com/mozilla-tw/ScreenshotGo/releases)
 * [Engineering breakdown](https://docs.google.com/document/d/1fVxr6q_UsH86P_TeKeJV09w_zcs5PfHw36RIL2lwHpE/edit)
