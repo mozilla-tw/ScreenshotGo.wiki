@@ -2,17 +2,21 @@
 * [Master schedule](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=0)
 * [Issue Stats](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=348279949)
 * [Meeting Notes](https://docs.google.com/document/d/1S7z5A7u3ck2v2I2GIu_wgycN95YqAIYuHancAcTFVNE/edit)
+
 ## Product
 * [User story & telemetry detail](https://docs.google.com/document/d/1OUIFRc23z9aFOeq_rifBsKOOMAgUDTeVqsrqzmBXoLc/edit)
+
 ## Design
 * [Interaction spec (v1.0+)](https://mozilla.invisionapp.com/share/24N3MMQB986)
 * [Visual spec (v1.0+)](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
+
 ## Engineering
 * [APK of milestone releases](https://github.com/mozilla-tw/ScreenshotGo/releases)
+
 ## Quality
 * [Test case & report](https://docs.google.com/spreadsheets/d/1tlhJBPlKwXmqzr-bZyykFbv1bbLzC0MMQxVWigF7zU0/edit#gid=1814723550)
 
-## Others
+## Archived
 * [Product exploration summary](https://docs.google.com/presentation/d/1xVRn7z4d3MLQL26XNKF9JDNYc1ahSfawMzP3XhXb42I/edit?ts=5b151113#slide=id.p)
 * Landing page tests
   * [summary](https://docs.google.com/presentation/d/1E7WBLS82WpJ14XhyjLbvThMsc0xMoDvKX52baDhTUHk/edit#slide=id.g3dc5425ac0_0_38)
