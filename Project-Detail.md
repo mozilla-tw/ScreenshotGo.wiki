@@ -20,7 +20,7 @@
 * [Test plan](https://docs.google.com/document/d/1ZzW8BWcz4MbtFOqyKqpmxifzZjS0XeKSCdKzvT8qXus/edit)
 * [Test case & report](https://docs.google.com/spreadsheets/d/1tlhJBPlKwXmqzr-bZyykFbv1bbLzC0MMQxVWigF7zU0/edit#gid=1814723550)
 ## EMG Member List
-* Product: Joe Cheng
+* Product: Chloe Chen, Joe Cheng
 * UX: Morpheus Chen (Interaction), Fang Shih (Visual), Harly Hsu
 * Engineering: Benjamin Cheng, Roger Chuang, Max Liu
 * Quality: Cynthia Tang
