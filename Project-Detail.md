@@ -14,7 +14,9 @@
 * [APK of milestone releases](https://github.com/mozilla-tw/ScreenshotGo/releases)
 
 ## Quality
-* [Test case & report](https://docs.google.com/spreadsheets/d/1tlhJBPlKwXmqzr-bZyykFbv1bbLzC0MMQxVWigF7zU0/edit#gid=1814723550)
+* [Test case & report](https://docs.google.com/spreadsheets/d/1wqMwemaY1dPN710suV7yRG1MqBp85UExFU9iNjA7jqQ/edit#gid=1814723550
+)
+
 
 ## Archived
 * [Product exploration summary](https://docs.google.com/presentation/d/1xVRn7z4d3MLQL26XNKF9JDNYc1ahSfawMzP3XhXb42I/edit?ts=5b151113#slide=id.p)
@@ -23,3 +25,4 @@
   * [test page #1](https://www.screenshotexplorer.com/d.html?utm_source=twitter-a&utm_medium=cpc&utm_campaign=screenshot-2018q3&utm_content=variant-a), [test page #2](https://www.screenshotexplorer.com/a.html?utm_source=twitter-b&utm_medium=cpc&utm_campaign=screenshot-2018q3&utm_content=variant-b)
 * [Engineering breakdown](https://docs.google.com/document/d/1fVxr6q_UsH86P_TeKeJV09w_zcs5PfHw36RIL2lwHpE/edit)
 * [Test plan](https://docs.google.com/document/d/1ZzW8BWcz4MbtFOqyKqpmxifzZjS0XeKSCdKzvT8qXus/edit)
+* [Test case & report (old)](https://docs.google.com/spreadsheets/d/1tlhJBPlKwXmqzr-bZyykFbv1bbLzC0MMQxVWigF7zU0/edit#gid=1814723550)
