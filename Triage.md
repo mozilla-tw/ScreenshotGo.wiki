@@ -33,7 +33,7 @@ All lower cases except the S and P system.
   * _**fab**_
   * _**others**_
 
-* The categories by design comliance, for issues not comlying the Interaction or Visual spec
+* The categories by "design compliance": for issues not complying the Interaction or Visual spec
   * _**spec-flow**_
   * _**spec-string**_
   * _**spec-color**_
