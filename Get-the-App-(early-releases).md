@@ -11,8 +11,9 @@ Get both or either of the Nightly and closed Alpha releases, your call!
 * Step#0: Get your Google account prepared
   * Make sure you’re using THE SAME Google account for all the following steps.
 
-* Step#1: Join the ScreenshotGo G+ community
-  * Visit [this page](https://plus.google.com/communities/109488112538677987121) and click "Ask to join", then for approval. (usually within 1 working day)
+* Step#1: Join the ScreenshotGo Google Group**
+  * Visit our [Google group page](https://groups.google.com/forum/#!forum/screenshotgo) and apply for membership, and wait for approval (usually within 1 working day).
+  * ** Since G+ is being phased out we recomand to use Google group (as above) instead. Though you can still visit [this page](https://plus.google.com/communities/109488112538677987121) and click "Ask to join" for approval (usually within 1 working day) if strongly preferred.
 
 * Step#2: Join the Nightly and/or closed Alpha testing program
   * Nightly: go to [this page](https://play.google.com/apps/testing/gro.allizom.scryer) and click "BECOME A TESTER"
@@ -21,6 +22,9 @@ Get both or either of the Nightly and closed Alpha releases, your call!
 * Step#3: Install the Nightly and/or closed Alpha release
     * Nightly: install [Scryer - Developer Preview](https://play.google.com/store/apps/details?id=gro.allizom.scryer&hl=zh-TW&ah=nFhV7ITm-kcerk0BGzmFrZuUScA) from GooglePlay
     * Alpha: install [Firefox ScreenshotGo Beta - Organize & Find it Faster](https://play.google.com/store/apps/details?id=org.mozilla.screenshot.go&hl=zh-TW&ah=nFhV7ITm-kcerk0BGzmFrZuUScA) from GooglePlay
+
+
+
 
 ### Alternatives
 
