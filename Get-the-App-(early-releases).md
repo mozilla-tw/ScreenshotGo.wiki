@@ -6,13 +6,13 @@ Get both or either of the Nightly and closed Alpha releases, your call!
 * Nightly: updated daily with all the latest features and patches.
 * Alpha: hand-picked version, the candidate for/the same as the open Beta, which is only available in Indonesia currently
 
-### Get the App in 5 minutes:
+### Get the App in 3 steps:
 
 * Step#0: Get your Google account prepared
   * Make sure you’re using THE SAME Google account for all the following steps.
 
 * Step#1: Join the ScreenshotGo G+ community
-  * Visit [this page](https://plus.google.com/communities/109488112538677987121?sqinv=c0w1a0RVeVotT2VpWXc5SDY5WFNlTUFUWXpxN1h3) and click "ACCEPT".
+  * Visit [this page](https://plus.google.com/communities/109488112538677987121) and click "Ask to join". Wait for approval. (usually within 1 working day)
 
 * Step#2: Join the Nightly and/or closed Alpha testing program
   * Nightly: go to [this page](https://play.google.com/apps/testing/gro.allizom.scryer) and click "BECOME A TESTER"
