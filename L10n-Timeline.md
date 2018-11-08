@@ -4,10 +4,15 @@ _**2018 Q4**_
 
 | Round # | PR Submitted | String Reviewed | L10n Due | Merge Day |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| ~~1st~~  | ~~Oct 02~~ | ~~Oct 04~~ | ~~Oct 08~~ | ~~Oct 09~~ |
-| ~~2nd~~  | ~~Oct 09~~ | ~~Oct 11~~ | ~~Oct 15~~ | ~~Oct 16~~ |
+| 7th  | TBD (All-hands)| TBD | TBD | TBD |
+| 6th  | Nov 13 | Nov 15 | Nov 19 | Nov 20 |
+| _**5th**_  | _**Nov 06**_ | _**Nov 08**_ | _**Nov 12**_ | _**Nov 13**_ |
+| ~~4th~~  | ~~Oct 30~~ | ~~Nov 01~~ | ~~Nov 05~~ | ~~Nov 06~~ |
 | ~~3rd~~  | ~~Oct 16~~ | ~~Oct 18~~ | ~~Oct 22~~ | ~~Oct 23~~ |
-| _**4th**_  | _**Oct 30**_ | _**Nov 01**_ | _**Nov 05**_ | _**Nov 06**_ |
+| ~~2nd~~  | ~~Oct 09~~ | ~~Oct 11~~ | ~~Oct 15~~ | ~~Oct 16~~ |
+| ~~1st~~  | ~~Oct 02~~ | ~~Oct 04~~ | ~~Oct 08~~ | ~~Oct 09~~ |
+
+
 
 _**2018 Q3**_
 * Before product launch in Q4, there's no regular l10n cadence for now.
