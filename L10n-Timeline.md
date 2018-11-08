@@ -4,7 +4,8 @@ _**2018 Q4**_
 
 | Round # | PR Submitted | String Reviewed | L10n Due | Merge Day |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 7th  | TBD (All-hands)| TBD | TBD | TBD |
+| 8th | Nov 27 | Nov 29 | Dec 03 | Dec 04 |
+| 7th  | Nov 20 | Nov 22 | Nov 26 | Nov 27 |
 | 6th  | Nov 13 | Nov 15 | Nov 19 | Nov 20 |
 | _**5th**_  | _**Nov 06**_ | _**Nov 08**_ | _**Nov 12**_ | _**Nov 13**_ |
 | ~~4th~~  | ~~Oct 30~~ | ~~Nov 01~~ | ~~Nov 05~~ | ~~Nov 06~~ |
