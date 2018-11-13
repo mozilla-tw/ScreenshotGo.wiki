@@ -7,8 +7,8 @@
 * [User story & telemetry detail](https://docs.google.com/document/d/1OUIFRc23z9aFOeq_rifBsKOOMAgUDTeVqsrqzmBXoLc/edit)
 
 ## Design
-* [Interaction spec (v1.0+)](https://mozilla.invisionapp.com/share/24N3MMQB986)
-* [Visual spec (v1.0+)](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
+* Interaction spec: [Main features](https://mozilla.invisionapp.com/share/24N3MMQB986), [OCR(draft)](https://mozilla.invisionapp.com/share/24N3MMQB986#/screens/330737026)
+* Visual spec: [All](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
 
 ## Engineering
 * [APK of milestone releases](https://github.com/mozilla-tw/ScreenshotGo/releases)
