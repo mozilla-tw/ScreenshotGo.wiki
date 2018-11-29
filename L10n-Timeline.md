@@ -4,13 +4,13 @@ _**2018 Q4**_
 
 | Round # | PR Submitted | String Reviewed | L10n Due | Merge Day |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| ~~1st~~  | ~~Oct 02~~ | ~~Oct 04~~ | ~~Oct 08~~ | ~~Oct 09~~ |
-| ~~2nd~~  | ~~Oct 09~~ | ~~Oct 11~~ | ~~Oct 15~~ | ~~Oct 16~~ |
-| ~~3rd~~  | ~~Oct 16~~ | ~~Oct 18~~ | ~~Oct 22~~ | ~~Oct 23~~ |
-| ~~4th~~  | ~~Oct 30~~ | ~~Nov 01~~ | ~~Nov 05~~ | ~~Nov 06~~ |
-| _**5th**_  | _**Nov 06**_ | _**Nov 08**_ | _**Nov 12**_ | _**Nov 13**_ |
+| 1st  | Oct 02 | Oct 04 | Oct 08 | Oct 09 |
+| 2nd  | Oct 09 | Oct 11 | Oct 15 | Oct 16 |
+| 3rd  | Oct 16 | Oct 18 | Oct 22 | Oct 23 |
+| 4th  | Oct 30 | Nov 01 | Nov 05 | Nov 06 |
+| 5th  | Nov 06 | Nov 08 | Nov 12 | Nov 13 |
 | 6th  | Nov 13 | Nov 15 | Nov 19 | Nov 20 |
-| 7th  | Nov 27 | Nov 29 | Dec 03 | Dec 04 |
+| _**7th**_  | _**Nov 27**_ | _**Nov 29**_ | _**Dec 03**_ | _**Dec 04**_ |
 | 8th  | Dec 04 | Dec 06 | Dec 10 | Dec 11 |
 | 9th  | Dec 11 | Dec 13 | Dec 17 | Dec 18 |
 | 10th  | Dec 18 | Dec 20 | Dec 24 | Dec 25 |
