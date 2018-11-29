@@ -7,7 +7,7 @@
 | 0   | v0.8 | N/A     | Nov 13  |Nov 14   | Nov. 19 | N/A |
 | 0.5 | v0.8 | Nov. 15 | Nov. 20 | Nov. 21 | Nov. 26 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/3) |
 | 1   | v0.8 | Nov. 15 | Nov. 27 | Nov. 28 | Dec. 03 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/1)|
-| 2   | v0.8 | Nov. 29 | Dec. 18 | Dec. 19 | Dec. 24 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/2) |
+| _**2**_   | _**v0.8**_ | _**Nov. 29**_ | _**Dec. 18**_ | _**Dec. 19**_ | _**Dec. 24**_ | _**[BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/2)**_ |
 | 3** | TBD | Dec. 20 | Jan. 01 | Jan. 02 | Jan. 07 | TBD |
 
 ** overlapping year end/new year holidays, subject to change
