@@ -6,7 +6,7 @@ Get both or either of the Nightly and closed Alpha releases, your call!
 * Nightly: updated daily with all the latest features and patches.
 * Alpha: hand-picked version, the candidate for/the same as the open Beta, which is only available in Indonesia currently
 
-### Get the App in 4 steps:
+### Get the App via GooglePlay in 4 steps:
 
 * Step#0: Get your Google account prepared
   * Make sure you’re using THE SAME Google account for all the following steps.
