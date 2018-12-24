@@ -7,7 +7,8 @@
 * [User story & telemetry detail](https://docs.google.com/document/d/1OUIFRc23z9aFOeq_rifBsKOOMAgUDTeVqsrqzmBXoLc/edit)
 
 ## Design
-* Interaction spec: [Main features](https://mozilla.invisionapp.com/share/24N3MMQB986), [OCR(draft)](https://mozilla.invisionapp.com/share/24N3MMQB986#/screens/330737026)
+* Interaction spec: [Main features](https://mozilla.invisionapp.com/share/24N3MMQB986), [OCR](
+https://mozilla.invisionapp.com/share/24N3MMQB986#/screens/330737026_Cover)
 * Visual spec: [All](https://mozilla.invisionapp.com/share/CQNB9INNKDX)
 
 ## Engineering
