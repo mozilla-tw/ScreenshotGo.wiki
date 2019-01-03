@@ -2,6 +2,7 @@
 
 * Date/time is by UTC+8 EOB
 * Current Sprint is marked **bold**
+* Check [HERE](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=833686343) for timeline until the end of 2019 Q1.
 
 | Sprint# | Release# | Planning |  Build RC  | Open Beta  | Production  | Sprint backlog |
 | ------- | -------- | -------- | ---------- | ---------- | ----------- | -------------- |
