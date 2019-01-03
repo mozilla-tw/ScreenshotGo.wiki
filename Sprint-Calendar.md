@@ -8,8 +8,10 @@
 | 0   | v0.8 | N/A     | Nov 13  |Nov 14   | Nov. 19 | N/A |
 | 0.5 | v0.8 | Nov. 15 | Nov. 20 | Nov. 21 | Nov. 26 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/3) |
 | 1   | v0.8 | Nov. 15 | Nov. 27 | Nov. 28 | Dec. 03 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/1)|
-| **2**   | **v0.8** | **Nov. 29** | **Dec. 18** | **Dec. 19** | **Dec. 24** | **[BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/2)** |
-| 3** | v0.8 | Dec. 20 | Dec. 28 | Jan. 02 | Jan. 07 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/4) |
+| 2   | v0.8 | Nov. 29 | Dec. 18 | Dec. 19 | Dec. 24 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/2) |
+| 3 | v0.8 | Dec. 20 | Dec. 28 | Jan. 02 | Jan. 07 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/4) |
+| **4** | **v0.8** | **Jan. 03** | **Jan. 15** | **Jan. 16** | **Jan. 21** | **[BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/5)** |
+| 5* | v0.8 | Jan. 17 | Jan. 29 | Jan. 30 | Feb. 04 | TBD |
 
-** overlapping year end/new year holidays, subject to change
+* overlapping CNY, subject to change
 
