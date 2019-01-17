@@ -7,10 +7,10 @@
 | Sprint# | Release# | Planning |  Build RC  | Open Beta  | Production  | Sprint backlog |
 | ------- | -------- | -------- | ---------- | ---------- | ----------- | -------------- |
 | 3 | v0.8 | Dec. 20 | Dec. 28 | Jan. 02 | Jan. 07 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/4) |
-| **4** | **v0.8** | **Jan. 03** | **Jan. 15** | **Jan. 16** | **Jan. 21** | **[BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/5)** |
-| 5* | v0.8 | Jan. 17 | Jan. 29 | Jan. 30 | Feb. 04 | TBD |
-
-* overlapping CNY, subject to change
+| 4 | v0.8 | Jan. 03 | Jan. 15 | Jan. 16 | Jan. 21 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/5) |
+| **5** | **v0.8** | **Jan. 17** | **Jan. 30** | **Jan. 31** | **Feb. 11** | **[BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/6)** |
+| 6 | v0.8 | Feb. 11 | Feb. 25 | Feb. 26 | Mar. 04 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/6) |
+| 7 | v0.8 | Mar. 27 | Mar. 12 | Mar. 13 | Mar. 18 | TBD |
 
 ## 2018 Q4
 
