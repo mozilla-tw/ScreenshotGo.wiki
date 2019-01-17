@@ -1,6 +1,8 @@
 ## Project
-* [Master schedule](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=0)
+* [Master schedule](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=0), [Timeline till 2019'Q1](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=833686343)
 * [Issue Stats](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=348279949)
+* [Release Checklist](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=1861649912)
+* [Retrospective](https://docs.google.com/spreadsheets/d/1g-A2wU07psOtx3GT9kokACXQpx2SjP9p3Vfdg8nHGIc/edit#gid=1829305477)
 * [Meeting Notes](https://docs.google.com/document/d/1S7z5A7u3ck2v2I2GIu_wgycN95YqAIYuHancAcTFVNE/edit)
 
 ## Product
