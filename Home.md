@@ -1,23 +1,20 @@
-## Product Name
-* Firefox ScreenshotGo (confirmed with Brand team and Legal)
+## Getting the Build
+* [How to get early releases](https://github.com/mozilla-tw/ScreenshotGo/wiki/Get-the-App-(early-releases))
 
-## Product Positioning
-* Wording in progress
-## Launch target
-* Indonesia (1st launch)
 ## Timeline
-* Open beta in GooglePlay: Sep. 28, 2018 
-* Official launch: Nov. 1, 2018
-## Taipei/EMG Member List
-* Product: Chloe Chen, Joe Cheng
-* UX: Morpheus Chen (Interaction), Fang Shih (Visual), Harly Hsu
-* Engineering: Benjamin Cheng, Roger Chuang, Max Liu
-* Quality: Cynthia Tang
-* Marketing: Cynthia Wang, Eddie Lin, Stella Tseng
-* Comms: Peyton Sun
-* Project Management: Wesly Huang
-## More Information
-* [Project detail](https://github.com/mozilla-tw/Scryer/wiki/Project-Detail)
+* Open Beta: Sep. 28, 2018 
+* [Sprint calendar](https://github.com/mozilla-tw/ScreenshotGo/wiki/Sprint-Calendar)
 
+## Project Detail
+* [Specs, Test cases, Sprint artifacts, etc.](https://github.com/mozilla-tw/ScreenshotGo/wiki/Project-Detail) 
+
+## Taipei/EMG Member List
+* Product: Chloe Chen
+* UX: Morpheus Chen (Interaction), Harly Hsu
+* Engineering: Benjamin Cheng, Roger Chuang, Max Liu
+* Quality: Daisy Liu
+* Marketing: Cynthia Wang, Eddie Lin, Stella Tseng
+* Comms: Peyton Sun, Erin Chen
+* Project Management: Wesly Huang
 
 
