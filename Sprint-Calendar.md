@@ -10,8 +10,8 @@
 | 4 | v0.8 | Jan. 03 | Jan. 15 | Jan. 16 | N/A | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/5) |
 | 5 | v0.8 | Jan. 17 | Jan. 30 | Jan. 31 | Feb. 11 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/6) |
 | 6 | v0.8 | Feb. 11 | Feb. 25 | Feb. 27 | N/A | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/7) |
-| **6+** | **v0.8** | **N/A** | **Mar. 6** | **Mar. 8** | **Mar. 11** | **[BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/7)** |
-| 7 | v0.8 | Mar. 08 | Mar. 14 | Mar. 18 | Mar. 20 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/8) |
+| 6+ | v0.8 | N/A | Mar. 6 | Mar. 8 | Mar. 11 | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/10) |
+| **7** | **v0.8** | **Mar. 08** | **Mar. 14** | **Mar. 18** | **Mar. 20** | [BACKLOG](https://github.com/mozilla-tw/ScreenshotGo/milestone/8) |
 
 ## 2018 Q4
 
