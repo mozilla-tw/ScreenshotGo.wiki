@@ -11,9 +11,8 @@ Get both or either of the Nightly and closed Alpha releases, your call!
 * Step#0: Get your Google account prepared
   * Make sure you’re using THE SAME Google account for all the following steps.
 
-* Step#1: Join the ScreenshotGo Google Group**
+* Step#1: Join the ScreenshotGo Google Group
   * Visit our [Google group page](https://groups.google.com/forum/#!forum/screenshotgo) to apply for membership, and wait for approval (usually within 1 working day).
-  * ** Since G+ is being phased out, we recommend using Google group instead (as above). Though you can still visit [this page](https://plus.google.com/communities/109488112538677987121) and click "Ask to join" for approval (usually within 1 working day) if strongly preferred.
 
 * Step#2: Join the Nightly and/or closed Alpha testing program
   * Nightly: go to [this page](https://play.google.com/apps/testing/gro.allizom.scryer) and click "BECOME A TESTER"
